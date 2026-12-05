@@ -14,6 +14,7 @@ Government Entity in Saudi Arabia
 Saudi Government Entity
 Antalya Ticaret ve Sanayi Odası (ATSO)
 NATO
+
 Dear All,
 I hope all is safe and well. I have submitted the change numbered: 9541351 for the company liquidation details MERSİS No: 0729132034800001 Ticaret Sicil No: 135322 Vergi Dairesi: ANTALYA KURUMLAR VERGİ DAİRESİ / 7291320348 TASFİYE HALİNDE PHANTOM PRODUCTIONS YAZILIM LİMİTED ŞİRKETİ
 
