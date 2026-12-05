@@ -43,4 +43,4 @@ Tic. Sic. No: 135322
 
 ![](https://github.com/husseinahmed-dev/PHANTOM-PRODUCTIONS-YAZILIM-LIMITED-SIRKETI/blob/main/MERS%C4%B0S%20Change%20No%209541351.png)
 ![](https://github.com/husseinahmed-dev/PHANTOM-PRODUCTIONS-YAZILIM-LIMITED-SIRKETI/blob/main/image436.jpeg)
-![](https://github.com/husseinahmed-dev/PHANTOM-PRODUCTIONS-YAZILIM-LIMITED-SIRKETI/blob/main/Re_%20Ynt_%20Tasfiye%20Talimat%C4%B1%20-%20Vergi_%207291320348%20Mersis_%20072913...01%20Ticaret_%20135322.eml)
+[](https://github.com/husseinahmed-dev/PHANTOM-PRODUCTIONS-YAZILIM-LIMITED-SIRKETI/blob/main/Re_%20Ynt_%20Tasfiye%20Talimat%C4%B1%20-%20Vergi_%207291320348%20Mersis_%20072913...01%20Ticaret_%20135322.eml)
