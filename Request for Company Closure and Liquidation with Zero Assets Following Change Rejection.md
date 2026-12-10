@@ -14,6 +14,7 @@ Government Entity in Saudi Arabia
 Saudi Government Entity
 Antalya Ticaret ve Sanayi Odası (ATSO)
 NATO
+
 Request for Company Closure and Liquidation with Zero Assets Following Change Rejection
 Değişiklik Talebinin Reddi Sonrasında Şirketin Kapatılması ve Tasfiyesi (Varlık Bulunmaması Durumu)
 -
