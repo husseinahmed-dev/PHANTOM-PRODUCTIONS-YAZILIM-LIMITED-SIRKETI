@@ -30,6 +30,7 @@ Document Date: 10/12/2026 — 14:39 UTC+3
 Belge Tarihi: 10/12/2026 — 14:39 UTC+3
 Signature Date: 10/12/2026 — 14:40 UTC+3
 İmza Tarihi: 10/12/2026 — 14:40 UTC+3
+
 PHANTOM PRODUCTIONS
 YAZILIM LTD. ŞTİ.
 Güneş Mah. Şehit Astsubay Ömer Halis Demir Cad.
