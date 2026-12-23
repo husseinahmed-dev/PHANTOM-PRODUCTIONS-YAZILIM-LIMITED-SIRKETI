@@ -15,6 +15,7 @@ Saudi Government Entity
 Federal Bureau of Investigation (FBI)
 Antalya Ticaret ve Sanayi Odası (ATSO)
 NATO
+
 Dear Sir/Madam,
 
 Kindly note the decision has been made with the Founder, Manager, and only legal shareholder of the company to liquidate all assets to $30 trillion dollars cash and creating 1 trillion dollars cash company.
