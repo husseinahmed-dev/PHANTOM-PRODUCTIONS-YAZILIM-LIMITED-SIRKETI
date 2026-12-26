@@ -56,3 +56,11 @@ Mersis No: 0729132034800001
 Tic. Sic. No: 135322
 ![](https://github.com/husseinahmed-dev/PHANTOM-PRODUCTIONS-YAZILIM-LIMITED-SIRKETI/blob/main/image439.jpeg)
 ![](https://github.com/husseinahmed-dev/PHANTOM-PRODUCTIONS-YAZILIM-LIMITED-SIRKETI/blob/main/image440.jpeg)
+
+Dear Sir/Madam,
+Kindly note that cutting a tape does not make you a member of the board nor a janitor.
+Regards,
+---
+Sayın İlgili,
+Kurdele kesmenin sizi ne yönetim kurulu üyesi ne de görevli (hademe/temizlik personeli) yaptığını hatırlatmak isteriz.
+Saygılarımızla,
