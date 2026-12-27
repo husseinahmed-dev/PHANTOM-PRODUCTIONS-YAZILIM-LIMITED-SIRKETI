@@ -15,6 +15,7 @@ Saudi Government Entity
 Federal Bureau of Investigation (FBI)
 Antalya Ticaret ve Sanayi Odası (ATSO)
 NATO
+Standard Chartered
 
 Dear Sir/Madam,
 
