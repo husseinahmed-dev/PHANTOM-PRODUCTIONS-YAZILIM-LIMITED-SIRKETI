@@ -24,3 +24,4 @@ Tic. Sic. No: 135322
 Dear Sir/Madam,
 Kindly note the compensation for the enforced tattoos carrying toxins that affect the neurons and muscles are totaling to the amount of $69 trillion dollars cash.
 Regards,
+![](https://github.com/husseinahmed-dev/PHANTOM-PRODUCTIONS-YAZILIM-LIMITED-SIRKETI/blob/main/image442.jpeg)
